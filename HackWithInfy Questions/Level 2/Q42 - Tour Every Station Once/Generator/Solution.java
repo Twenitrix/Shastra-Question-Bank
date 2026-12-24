@@ -1,0 +1,48 @@
+// Tour Every Station Once - Solution/Solution.java
+import java.util.*;
+
+public class Solution {
+    static final long MOD = 1_000_000_007L;
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        if (!scanner.hasNextInt()) return;
+        int n = scanner.nextInt();
+        int m = scanner.nextInt();
+
+        int[] adjMask = new int[n];
+        for (int i = 0; i < m; i++) {
+            int u = scanner.nextInt() - 1;
+            int v = scanner.nextInt() - 1;
+            if (u != v) {
+                adjMask[u] |= (1 << v);
+            }
+        }
+
+        int full = 1 << n;
+        long[][] dp = new long[full][n];
+        for (int u = 0; u < n; u++) {
+            dp[1 << u][u] = 1;
+        }
+
+        for (int mask = 1; mask < full; mask++) {
+            for (int u = 0; u < n; u++) {
+                long ways = dp[mask][u];
+                if (ways == 0) continue;
+                int avail = adjMask[u] & ~mask;
+                while (avail != 0) {
+                    int bit = avail & -avail;
+                    int v = Integer.numberOfTrailingZeros(bit);
+                    dp[mask | bit][v] = (dp[mask | bit][v] + ways) % MOD;
+                    avail ^= bit;
+                }
+            }
+        }
+
+        long ans = 0;
+        for (int u = 0; u < n; u++) {
+            ans = (ans + dp[full - 1][u]) % MOD;
+        }
+        System.out.println(ans);
+    }
+}
