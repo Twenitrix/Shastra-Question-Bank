@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Question01" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question02" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question03" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question04" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question05" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question06" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question07" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question08" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question09" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question10" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question11" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question12" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question13" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question14" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question15" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question16" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question17" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question18" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question19" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question20" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question21" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question22" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question23" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question24" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question25" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question26" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question27" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question28" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question29" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question30" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Question31" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

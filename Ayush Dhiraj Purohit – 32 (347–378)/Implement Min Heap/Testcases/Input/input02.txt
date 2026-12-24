@@ -1,7 +1,0 @@
-6
-initializeHeap
-isEmpty
-insert 42
-getMin
-heapSize
-isEmpty

@@ -1,4 +1,0 @@
-3
-INSERT abc
-DELETE abc
-SEARCH abc

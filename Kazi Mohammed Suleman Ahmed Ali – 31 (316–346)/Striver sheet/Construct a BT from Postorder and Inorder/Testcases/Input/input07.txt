@@ -1,2 +1,0 @@
-inorder = [2, 1]
-postorder = [2, 1]
