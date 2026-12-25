@@ -1,0 +1,4 @@
+Even: 45
+Odd: 50
+Positive: 44
+Negative: 51

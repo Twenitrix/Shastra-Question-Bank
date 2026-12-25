@@ -1,0 +1,4 @@
+Even: 256
+Odd: 238
+Positive: 239
+Negative: 255

@@ -1,0 +1,4 @@
+Even: 180
+Odd: 150
+Positive: 153
+Negative: 177

@@ -1,0 +1,4 @@
+Even: 403
+Odd: 412
+Positive: 415
+Negative: 400

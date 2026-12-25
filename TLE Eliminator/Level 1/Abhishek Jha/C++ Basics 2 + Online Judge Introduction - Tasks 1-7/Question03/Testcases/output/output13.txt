@@ -1,0 +1,4 @@
+Even: 96
+Odd: 94
+Positive: 89
+Negative: 101

@@ -1,0 +1,4 @@
+Even: 345
+Odd: 320
+Positive: 308
+Negative: 357
