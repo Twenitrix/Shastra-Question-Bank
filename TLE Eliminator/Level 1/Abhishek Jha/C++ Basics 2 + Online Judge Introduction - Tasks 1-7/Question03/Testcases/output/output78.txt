@@ -1,0 +1,4 @@
+Even: 15
+Odd: 12
+Positive: 13
+Negative: 14
